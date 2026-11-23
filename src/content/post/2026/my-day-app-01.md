@@ -12,6 +12,8 @@ metadata:
   canonical: https://peterwitham.com/2026/my-day-app-01/
 ---
 
+[Now called Just Journal, signup here](https://www.justj.app)
+
 The app that I started building for myself and then decided others might have a need is really taking shape.
 
 The idea is this. I wanted a simple app that allowed for multiple journals and journal types to track anything I need. In my case, the two most used are the daily journal and my development journal.
